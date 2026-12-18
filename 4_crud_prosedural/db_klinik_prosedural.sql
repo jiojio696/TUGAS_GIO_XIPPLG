@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS db_klinik;
+USE db_klinik;
+
+CREATE TABLE IF NOT EXISTS tb_pasien (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    keluhan TEXT NOT NULL
+);
